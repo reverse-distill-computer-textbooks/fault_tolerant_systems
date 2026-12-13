@@ -1,0 +1,57 @@
+[
+  {
+    "title": "Fault-Tolerant Systems: start here",
+    "file": "start.md",
+    "part": ""
+  },
+  {
+    "title": "1. Decide what the system must survive",
+    "file": "chapters/01.md",
+    "part": "Chapters"
+  },
+  {
+    "title": "2. Keep hardware failures from becoming service failures",
+    "file": "chapters/02.md",
+    "part": "Chapters"
+  },
+  {
+    "title": "3. Protect results with redundant information",
+    "file": "chapters/03.md",
+    "part": "Chapters"
+  },
+  {
+    "title": "4. Keeping paths available when links fail",
+    "file": "chapters/04.md",
+    "part": "Chapters"
+  },
+  {
+    "title": "5. Recovering from incorrect software behavior",
+    "file": "chapters/05.md",
+    "part": "Chapters"
+  },
+  {
+    "title": "6. Recovering from saved state",
+    "file": "chapters/06.md",
+    "part": "Chapters"
+  },
+  {
+    "title": "7. What real fault-tolerant systems protect",
+    "file": "chapters/07.md",
+    "part": "Chapters"
+  },
+  {
+    "title": "8. Recovering manufacturing yield through redundancy",
+    "file": "chapters/08.md",
+    "part": "Chapters"
+  },
+  {
+    "title": "9. Preserve cryptographic correctness when computation fails",
+    "file": "chapters/09.md",
+    "part": "Chapters"
+  },
+  {
+    "title": "10. Simulate reliability without mistaking samples for proof",
+    "file": "chapters/10.md",
+    "part": "Chapters"
+  }
+]
